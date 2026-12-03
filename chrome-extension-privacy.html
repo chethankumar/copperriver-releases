@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CopperRiver for Chrome – Privacy Policy</title>
+<style>
+  :root { --fg: #1f1a16; --muted: #6f655c; --accent: #b5562b; --bg: #fbf8f4; }
+  @media (prefers-color-scheme: dark) { :root { --fg: #efe9e2; --muted: #a99f95; --accent: #d9774a; --bg: #1c1916; } }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+  main { max-width: 680px; margin: 0 auto; padding: 48px 16px 64px; }
+  h1 { font-size: 30px; margin: 0 0 4px; } h2 { font-size: 20px; margin-top: 32px; }
+  .muted { color: var(--muted); } a { color: var(--accent); }
+</style>
+</head>
+<body>
+<main>
+<h1>CopperRiver for Chrome Privacy Policy</h1>
+<p class="muted">Last updated 3 December 2026</p>
+
+<p>CopperRiver for Chrome connects your Chrome browser to the CopperRiver desktop app and its agent22 runtime running on your own computer. <strong>The extension talks only to your computer, over a local connection to 127.0.0.1 (localhost). It never sends data to the developer or to any other server.</strong> It has no accounts, ads, analytics or tracking.</p>
+
+<h2>What the extension can access</h2>
+<p>The extension acts only on tabs in the orange "CopperRiver" tab group: tabs the agent opened for you, and tabs you lend it from the popup. For those tabs it can read page content (text, page structure, screenshots, and console and network diagnostics) and act on the page (click, type, scroll, upload files you choose). Tabs outside the group are never shared with the agent. You can take a tab back, pause the agent, or limit it to the domains you list, at any time.</p>
+
+<h2>Where that data goes</h2>
+<p>Content from shared tabs goes only to the CopperRiver desktop app on the same computer, over a WebSocket connection that the extension restricts to 127.0.0.1 or localhost. It cannot be pointed at a remote address. What the desktop app does with that content, such as sending it to an AI model provider you have set up, is controlled by you in the desktop app.</p>
+
+<h2>What the extension stores</h2>
+<p>The extension keeps a few settings in Chrome's local extension storage on your computer: whether the agent is paused, the local connection address, an optional pairing token, and your optional domain allowlist. Removing the extension deletes them.</p>
+
+<h2>What we don't do</h2>
+<ul>
+<li>We don't collect, sell or share your data with third parties.</li>
+<li>We don't use or transfer data for any purpose other than the extension's single purpose described above.</li>
+<li>We don't use or transfer data to determine creditworthiness or for lending purposes.</li>
+</ul>
+
+<h2>Children</h2>
+<p>The extension collects no data from anyone, including children.</p>
+
+<h2>Changes and contact</h2>
+<p>If this policy changes, this page will be updated. Questions: <a href="mailto:support@copperriver.ai">support@copperriver.ai</a>.</p>
+</main>
+</body>
+</html>
